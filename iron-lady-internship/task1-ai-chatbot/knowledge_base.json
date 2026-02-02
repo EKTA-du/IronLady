@@ -1,0 +1,15 @@
+{
+  "about_iron_lady": {
+    "mission": "Empowering women through career development and tech education",
+    "target_audience": "Women professionals, career switchers, aspiring leaders",
+    "values": ["Inclusivity", "Support", "Excellence", "Community"]
+  },
+  "program_details": {
+    "tech_accelerator": {
+      "modules": ["Web Fundamentals", "Python Programming", "Data Structures", "Full-Stack Development", "Projects"],
+      "schedule": "Weekday evenings & weekends",
+      "cost": "Flexible payment plans available",
+      "success_rate": "92% placement rate"
+    }
+  }
+}
